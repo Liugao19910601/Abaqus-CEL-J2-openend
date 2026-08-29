@@ -1,0 +1,2 @@
+ abaqus job=CELJ2 input=../J2CLOSEPILE.inp user=../vumat_J2ggai1.cpp double=both cpus=16 mp_mode=threads int
+cd J2colsepile\Job

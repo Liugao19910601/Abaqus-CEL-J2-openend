@@ -1,0 +1,36 @@
+# 编译文件
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+
+# build目录
+build/
+Build/
+bin/
+
+# 临时文件
+*.tmp
+*.log
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# 大型计算输出
+output/
+results/
+Results/
+
+# Abaqus
+*.odb
+*.dat
+*.msg
+*.sta
+*.sim
+*.prt
+*.com
